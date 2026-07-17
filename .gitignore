@@ -1,0 +1,58 @@
+# Model weights (large files)
+indexTTS2/checkpoints/
+indexTTS2/checkpoints/.cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# TTS output
+tts_output/
+result.wav
+
+# Cache
+.cache/
+.cache
+.cache/
+
+# Temp
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+.cursor-server/
+.windsurf/
+.windsurf-server/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env
+
+# conda / nvm
+.nvm/
+.oh-my-zsh/
+
+# History files
+.bash_history
+.zsh_history
+
+# SSH keys
+.ssh/
+
+# wget
+.wget-hsts
+
+# zsh
+.zcompdump
